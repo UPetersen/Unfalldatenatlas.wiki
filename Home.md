@@ -6,10 +6,10 @@ Diese Applikation nutzt [frei verfügbare Unfalldaten des Deutschen Statistische
 
 [Datenlizenz Deutschland – Namensnennung – Version 2.0](https://www.govdata.de/dl-de/by-2-0).
 
-Die Daten sind vorgeladen und werden beim ersten Start der App in eine lokale Datenbank umgespeichert.
+Die Unfalldaten sind im Originalformat des statistischen Bundesamts im Download enthalten und werden beim ersten Start der App in eine lokale Datenbank umgespeichert.
 
-Es werden keine weiteren Daten gespeichert. Es werden keine personenbezogenen Daten des Nutzers gespeichert.
+Es werden keine personenbezogenen Daten gespeichert. 
 
-Die App nutzt den aktuellen Standort des Anzeigegerätes (iPhone, iPad oder Mac), um diesen auf der Karte anzuzeigen und eine schnellen Wechsel zu diesem Ort zu ermöglichen. Der Standort wird nicht gespeichert. 
+Wenn der Nutzer dem Teilen des Standorts für diese App zustimmt, wird der aktuelle Standort des Anzeigegerätes (iPhone, iPad oder Mac) verwendet, um diesen auf der Karte anzuzeigen und einen schnellen Wechsel zu diesem Ort zu ermöglichen. Der Standort wird nicht gespeichert. 
 
 
