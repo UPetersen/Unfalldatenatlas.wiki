@@ -1,6 +1,6 @@
 Welcome to the Unfalldatenatlas wiki!
 
-Datenschutzerklärung:
+# Datenschutzerklärung
 
 Diese Applikation nutzt [frei verfügbare Unfalldaten des Deutschen Statistischen Bundesamts.](https://unfallatlas.statistikportal.de/_opendata2022.html) Die Nutzung der Daten erfolgt auf Basis der 
 
